@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+form {
+    width: 550px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 10px black;
+    padding: 15px;
+    gap: 15px;
+    margin: 30px auto;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+form .area {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    
+}
+
+.left, .right {
+    width: 50%;
+}
+
+input, button {
+    height: 35px;
+}
+
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sqesi {
+    
+    flex-direction: row !important;
+    
+}
+
+.genderField {
+    display: flex;
+    align-items: center;
+}
+
+
+.margina {
+    margin-top: 130px;
+    border: 2px solid black;
+}
+
+
+.bruh {
+    margin-top: 130px;
+}
